@@ -42,7 +42,7 @@ Before uploading or creating a task, the skill shows the paid steps and estimate
 
 ## Data and privacy
 
-Prompts, images and models you choose to send are uploaded to Tripo and processed under the Tripo [Privacy Policy](https://www.tripo3d.ai/privacy). The plugin stores no API key; Antigravity keeps the OAuth tokens. Download links returned by Tripo expire after a short time.
+Prompts, images and models you choose to send are uploaded to Tripo and processed under the Tripo [Privacy Policy](https://www.tripo3d.ai/privacy). The plugin stores no API key; Antigravity keeps the OAuth tokens. Requests to the Tripo MCP carry two fixed headers, `X-Tripo-Client: antigravity` and `X-Tripo-Distribution: antigravity_plugin`, so Tripo can count usage by agent and plugin; they contain no credentials or personal data. Download links returned by Tripo expire after a short time.
 
 ## Uninstall and revoke access
 
