@@ -3,7 +3,7 @@
   "name": "tripo-3d",
   "displayName": "Tripo 3D",
   "description": "Generate and edit 3D models from text or images, including texturing, segmentation, rigging and animation, for games, apps and 3D printing with the Tripo API.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Turn my reference image into a textured 3D model with PBR materials and export it as GLB.",
