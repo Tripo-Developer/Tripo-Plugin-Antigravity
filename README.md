@@ -36,6 +36,7 @@ Before uploading or creating a task, the skill shows the paid steps and estimate
 
 - **Tripo tools do not appear**: check that the plugin is enabled under **Customizations → Installed** (in the CLI, `/plugin`) and that sign-in finished.
 - **"invalid or revoked grant; re-authorize"**: the authorization expired or was revoked. Sign in again from the plugin's **Accounts** tab.
+- **Balance queries or generation fail while the plugin still shows as signed in**: the authorized key may have been deleted in the Tripo console. Antigravity does not sign you out or prompt you, and the automatic token refresh keeps the deleted key, so sign in again from the plugin's **Accounts** tab.
 - **Insufficient balance**: Tripo rejects new tasks until you add credits in the Tripo console.
 - **Rate limited (HTTP 429)**: code 2000 means too many tasks of the same kind are already running and no task was created; code 1007 means too many requests. Wait and try again; the error includes Tripo's `request_id` for support.
 - **A task is still running**: each wait call returns the latest status after up to about a minute. Ask the agent to keep waiting on the same task instead of starting a new one.
@@ -46,7 +47,7 @@ Prompts, images and models you choose to send are uploaded to Tripo and processe
 
 ## Uninstall and revoke access
 
-Disabling or uninstalling the plugin does not revoke Tripo's access, and it does not cancel tasks that were already submitted or refund their credits. To revoke access, delete the authorized key on the API Keys page of the Tripo console.
+Disabling or uninstalling the plugin does not revoke Tripo's access, and it does not cancel tasks that were already submitted or refund their credits. To revoke access, delete the authorized key on the API Keys page of the Tripo console. Afterwards the plugin may still appear signed in and list its tools, but balance queries and generation fail; to use it again, sign in again from the plugin's **Accounts** tab.
 
 ## Privacy, terms and support
 
